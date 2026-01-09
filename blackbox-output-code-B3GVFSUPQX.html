@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Download & Buat Gambar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Website Download & Buat Gambar</h1>
+        <p>Download gambar favorit atau buat gambar baru dengan canvas!</p>
+    </header>
+
+    <section id="download-section">
+        <h2>Download Gambar</h2>
+        <div class="gallery">
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200?text=Gambar+1" alt="Gambar 1">
+                <button onclick="downloadImage('https://via.placeholder.com/300x200?text=Gambar+1', 'gambar1.jpg')">Download</button>
+            </div>
+            <div class="image-item">
+                <img src="https://via.placeholder.com/300x200?text=Gambar+2" alt="Gambar 2">
+                <button onclick="downloadImage('https://via.placeholder.com/300x200?text=Gambar+2', 'gambar2.jpg')">Download</button>
+            </div>
+            <!-- Tambahkan lebih banyak gambar di sini -->
+        </div>
+    </section>
+
+    <section id="create-section">
+        <h2>Buat Gambar Baru</h2>
+        <canvas id="drawing-canvas" width="600" height="400"></canvas>
+        <br>
+        <button onclick="clearCanvas()">Hapus Gambar</button>
+        <button onclick="downloadCanvas()">Download Gambar</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
